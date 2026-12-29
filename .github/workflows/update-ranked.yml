@@ -1,8 +1,8 @@
 name: Refresh ranked multi config
 
+# Scheduled ranking runs locally on CN network via refresh_rank.ps1.
+# This workflow is kept for manual verification only.
 on:
-  schedule:
-    - cron: '0 22 * * *'
   workflow_dispatch:
 
 permissions:
