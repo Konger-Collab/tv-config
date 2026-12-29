@@ -2,7 +2,68 @@
 
 执行节点：EdgeOne Makers 中国站
 
-上游频道 165，实测可播 0，剔除 165
+上游频道 165，实测可播 61，剔除 104
 
 ## 可播频道
 
+- ABN China (720p)
+- Ando TV (1080p)
+- Angel TV Chinese (720p)
+- Anhui TV (1080p)
+- Anshun Comprehensive News Channel
+- Baicheng TV [Geo-blocked]
+- BRTV Kaku Childrens Channel (1080p)
+- CCTV+ 1 (600p) [Not 24/7]
+- CCTV+ 2 (600p) [Not 24/7]
+- CCTV-8K HD (1080p)
+- CCTV-9 (576i)
+- CCTV-Billiards (1080p)
+- CCTV-Culture of Quality SD (1080p)
+- CCTV-Golf & Tennis (1080p)
+- CCTV-Health (1080p)
+- CCTV-Nostalgia Theater (1080p)
+- CCTV-Storm Football (1080p)
+- CCTV-Storm Music (1080p)
+- CCTV-Storm Theater (1080p)
+- CCTV-The First Theater (1080p)
+- CCTV-Weapon & Technology (1080p)
+- CCTV-Women's Fashion SD (1080p)
+- CCTV-World Geography SD (1080p)
+- Chaozhou Public Channel
+- Chifeng Comprehensive News Chanel
+- Chuxiong News Channel [Not 24/7]
+- Dongguan Comprehensive News Channel
+- Dragon TV International
+- Fujian Children's Channel
+- Fujian Straits TV
+- Guizhou TV (2160p)
+- Harbin Comprehensive News Channel
+- Harbin Lifestyle Channel
+- Harbin Movie Channel
+- Hebei TV (540p)
+- Hunan Economy Channel
+- Hunan Entertainment Channel
+- Hunan Politics & Law Channel
+- Jilin City Channel
+- Jilin Lifestyle Channel
+- Jilin Movie Channel
+- Jilin Rural Channel
+- Jingmen Comprehensive News Channel
+- Kangba TV
+- Lanzhou Comprehensive News Channel
+- Lanzhou Culture & Tourism Channel
+- Nei Monggol TV (960p)
+- QTV-2
+- QTV-5
+- Siping TV
+- Tonghua TV (1080p)
+- TV BRICS Chinese (1080p)
+- VoA TV China (1080p)
+- Xiamen Star TV China
+- Xinjiang TV 8
+- Xizang TV Chinese
+- Xizang TV Tibetan
+- Yanbian Cinese Comprehensive Channel [Not 24/7]
+- Yichang Sanxia General Channel
+- Yichang Sanxia Travel & Life Channel
+- Zhejiang International Channel
