@@ -104,6 +104,8 @@ def main():
     for u in candidates:
         if isinstance(cfg, dict) and isinstance(cfg.get("urls"), list) and cfg["urls"]:
             break
+        if u == args.upstream:
+            continue
         print("切换上游镜像：%s" % u)
         cfg = fetch_json(u, timeout=12)
     if not isinstance(cfg, dict) or not isinstance(cfg.get("urls"), list) or not cfg["urls"]:
