@@ -15,6 +15,13 @@ import sys
 import tempfile
 
 UPSTREAM = "https://ghproxy.net/https://raw.githubusercontent.com/WLXDWSS/FongMi-Dict/main/config/multi.json"
+UPSTREAM_CANDIDATES = [
+    UPSTREAM,
+    "https://gh-proxy.com/https://raw.githubusercontent.com/WLXDWSS/FongMi-Dict/main/config/multi.json",
+    "https://fastly.jsdelivr.net/gh/WLXDWSS/FongMi-Dict@main/config/multi.json",
+    "https://cdn.jsdelivr.net/gh/WLXDWSS/FongMi-Dict@main/config/multi.json",
+    "https://raw.githubusercontent.com/WLXDWSS/FongMi-Dict/main/config/multi.json",
+]
 UA = "okhttp/3.12.13"
 
 
@@ -93,8 +100,14 @@ def main():
     args = ap.parse_args()
 
     cfg = fetch_json(args.upstream)
+    candidates = [args.upstream] if args.upstream != UPSTREAM else UPSTREAM_CANDIDATES
+    for u in candidates:
+        if isinstance(cfg, dict) and isinstance(cfg.get("urls"), list) and cfg["urls"]:
+            break
+        print("切换上游镜像：%s" % u)
+        cfg = fetch_json(u, timeout=12)
     if not isinstance(cfg, dict) or not isinstance(cfg.get("urls"), list) or not cfg["urls"]:
-        print("上游 multi.json 无 urls 列表", file=sys.stderr)
+        print("上游 multi.json 无 urls 列表（所有镜像均不可用）", file=sys.stderr)
         sys.exit(1)
 
     items = cfg["urls"]
