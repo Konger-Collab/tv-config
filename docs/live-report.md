@@ -2,11 +2,12 @@
 
 执行节点：EdgeOne Makers 中国站
 
-上游频道 167，实测可播 65，剔除 102
+上游频道 167，实测可播 67，剔除 100
 
 ## 可播频道
 
 - ABN China (720p)
+- Ando TV (1080p)
 - Angel TV Chinese (720p)
 - Anhui TV (1080p)
 - Anshun Comprehensive News Channel
@@ -47,15 +48,17 @@
 - Chaozhou Public Channel
 - Chifeng Comprehensive News Chanel
 - Chuxiong News Channel [Not 24/7]
+- Dongguan Comprehensive News Channel
 - Dragon TV International
 - Global Travel Channel
 - Guangzhou TV
 - Guizhou TV (2160p)
+- Harbin Comprehensive News Channel
+- Harbin Lifestyle Channel
 - Hebei TV (540p)
 - Hebi News Channel (480p) [Not 24/7]
 - Hunan Economy Channel
 - Hunan Entertainment Channel
-- Jingmen Comprehensive News Channel
 - Kangba TV
 - Lanzhou Comprehensive News Channel
 - Lanzhou Culture & Tourism Channel
@@ -68,6 +71,5 @@
 - Xinjiang TV 8
 - Xizang TV Chinese
 - Xizang TV Tibetan
-- Yichang Sanxia General Channel
-- Yichang Sanxia Travel & Life Channel
+- Yanbian Cinese Comprehensive Channel [Not 24/7]
 - Zhejiang International Channel
