@@ -2,7 +2,7 @@
 
 执行节点：EdgeOne Makers 中国站
 
-上游频道 167，实测可播 67，剔除 100
+上游频道 167，实测可播 73，剔除 94
 
 ## 可播频道
 
@@ -16,6 +16,7 @@
 - CCTV+ 1 (600p) [Not 24/7]
 - CCTV+ 2 (600p) [Not 24/7]
 - CCTV-1 (720p)
+- CCTV-1 HD (1080p)
 - CCTV-2 (720p)
 - CCTV-3 (720p)
 - CCTV-5+ (1080p)
@@ -44,6 +45,7 @@
 - CCTV-Weapon & Technology (1080p)
 - CCTV-Women's Fashion SD (1080p)
 - CCTV-World Geography SD (1080p)
+- CETV-3
 - Chaozhou Comprehensive Channel
 - Chaozhou Public Channel
 - Chifeng Comprehensive News Chanel
@@ -55,10 +57,12 @@
 - Guizhou TV (2160p)
 - Harbin Comprehensive News Channel
 - Harbin Lifestyle Channel
+- Harbin Movie Channel
 - Hebei TV (540p)
 - Hebi News Channel (480p) [Not 24/7]
 - Hunan Economy Channel
 - Hunan Entertainment Channel
+- Jingmen Comprehensive News Channel
 - Kangba TV
 - Lanzhou Comprehensive News Channel
 - Lanzhou Culture & Tourism Channel
@@ -72,4 +76,6 @@
 - Xizang TV Chinese
 - Xizang TV Tibetan
 - Yanbian Cinese Comprehensive Channel [Not 24/7]
+- Yichang Sanxia General Channel
+- Yichang Sanxia Travel & Life Channel
 - Zhejiang International Channel
